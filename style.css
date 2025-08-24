@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(rgba(20, 20, 20, .6), rgba(20, 20, 20, .6)), url(./images/statium-bg.jpg) no-repeat center center/cover;
+    height: 100vh;
+}
+
+.scoreboard-container {
+    background-color: black;
+    height: 31.25rem;
+    width: 46.875rem;
+    margin: 4rem auto;
+    border: 2px solid #f5f5f5;
+    border-radius: 0.5rem;
+}
+
+.scores-flex-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    column-gap: 5rem;
+    padding-top: 3rem;
+}
+
+.team-heading {
+    color: #f5f5f5;
+    text-transform: uppercase;
+    font-size: 2.25rem;
+}
+
+.score-container {
+    border: 1px solid #f5f5f5;
+    border-radius: 0.5rem;
+    height: 6.25rem;
+    width: 6.25rem;
+    margin: 2rem auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.score {
+    color: #f5f5f5;
+    font-size: 2.75rem;
+}
+
+.buttons-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.btn {
+    background-color: #ff5733;
+    color: #f5f5f5;
+    border: 1px solid #f5f5f5;
+    border-radius: 0.5rem;
+    width: 7.5rem;
+    height: 2.5rem;
+    cursor: pointer;
+}
+
+.winner-message {
+    color: #f5f5f5;
+    text-align: center;
+    padding-top: 2rem;
+    font-size: 1.3125rem
+}
+
+#reset-btn {
+    margin: 0 auto;
+    display: none;
+}

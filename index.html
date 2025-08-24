@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Score Board</title>
+</head>
+<body>
+    <main>
+    <section class="scoreboard-container">
+        <p id="winner-message" class="winner-message"></p>
+        <div class="scores-flex-container">
+            <div class="home-team-container">
+                <h2 class="team-heading">Home</h2>
+                <div class="score-container">
+                    <p id="home-team-score-el" class="score">0</p>
+                </div>
+                <div class="buttons-container">
+                    <button id="home-touchdown" class="btn" type="button">Touchdown</button>
+                    <button id="home-extrapoint" class="btn" type="button">Extra Point</button>
+                    <button id="home-fieldgoal" class="btn" type="button">Field Goal</button>
+
+                </div>
+            </div>
+             <div class="away-team-container">
+                <h2 class="team-heading">Away</h2>
+                <div class="score-container">
+                    <p id="away-team-score-el" class="score">0</p>
+                </div>
+                <div class="buttons-container">
+                    <button id="away-touchdown" class="btn" type="button">Touchdown</button>
+                    <button id="away-extrapoint" class="btn" type="button">Extra Point</button>
+                    <button id="away-fieldgoal" class="btn" type="button">Field Goal</button>
+
+                </div>
+            </div>
+        </div>
+        <button class="btn" id="reset-btn" type="button">Reset</button>
+    </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
